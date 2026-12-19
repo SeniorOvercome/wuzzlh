@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[toolchain]
+channel = "stable-x86_64-unknown-linux-musl"
+targets = ["x86_64-unknown-linux-musl"]
+profile = "minimal"

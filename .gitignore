@@ -1,0 +1,23 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Credentials and secrets are never committed
+*.env
+.env
+**/*.key
+**/secrets*
+private_key*
+
+# Raw API captures - forensic value but bulky; keep curated fixtures only
+data/raw/
+!data/raw/.gitkeep
+
+# Live durable state (database + WAL siblings) - operator-owned, not source
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Rust
+target/
+**/target/
+
+# Runtime logs stay local (regenerable; capture log grows unboundedly)
+data/logs/
